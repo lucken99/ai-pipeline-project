@@ -1,0 +1,12 @@
+python-dotenv
+requests
+langchain-core
+langchain
+qdrant-client
+langgraph
+ipython
+pytest
+streamlit
+langchain-community
+langchain-openai
+pypdf
